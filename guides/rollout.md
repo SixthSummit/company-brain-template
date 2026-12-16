@@ -1,46 +1,47 @@
 # Client launch and handoff
 
-[Home](../README.md) · [Owner setup](setup.md) · [Access](access.md) · [Question desk](assistant.md)
+[Home](../README.md) · [Owner setup](setup.md) · [Access](access.md) · [Bot setup](assistant.md) · [Editor prompt](editor.md)
 
-Use this as a working checklist on a kickoff call. Track completion in the client’s own project system. **Keep all client details out of the public template.**
+Track results in the client’s own workspace. Keep client information out of the public template.
 
 ## Before the call
 
-- [ ] Ask the client to bring a GitHub organization owner, one subject expert, a designated approver and one pilot teammate. One person may cover multiple roles.
-- [ ] Agree who can see the playbook, which systems hold original records and what must stay out. Confirm whether using an AI workspace is approved.
-- [ ] Choose one repeat question and one harmless test question with no documented answer. Use invented cases.
-- [ ] Arrange temporary, individually named access for the implementer only if needed. Record an end date.
+- [ ] Bring the client’s GitHub admin, one expert, an editor, a different reviewer and a pilot reader. One person may cover several roles. Have each use their own sign-in.
+- [ ] Agree on one audience, one common question and one invented question the brain cannot answer. Confirm every participant may see all files, issues, drafts and history.
+- [ ] Check the approved AI workspace, GitHub connection, plan, review rules and access. Arrange temporary, named implementer access only if necessary. Set an end date.
 
 ## During the call
 
-1. Have the client share their screen and [create a private copy](setup.md) under the company. Check access with the backup owner. Save the private link in the client’s approved workspace.
-2. Complete [the first page](../playbook/start-here.md) together. Use [the interview](interview.md) to capture one real process, one exception and the owner. Have the client review and approve.
-3. Choose the approved-file assistant or direct GitHub route. Give the pilot teammate [the correct link](team.md). Let them try without coaching.
-4. Have the owner change one harmless detail. Review it, replace the assistant file if used, and repeat the test. Agree who owns this step going forward.
+1. Have the client [make a private brain](setup.md) under their organization or [connect an existing one](https://sixthsummit.github.io/company-brain-template/#connect). Verify the company name, Private badge, backup owner and active GitHub access.
+2. Write the first page. Use the [interview](interview.md) to capture one common question and one exception. Obtain the expert’s review. Confirm today’s answer on the default branch.
+3. [Set up GitHub review](editor.md#before-the-first-edit) and [connect the Bot](assistant.md). Have the reader open [their invitation](team.md). Use individual accounts. Remove any duplicate uploads and policy memories before rollout.
+4. Run the tests below with harmless information. Keep access limited until they pass. For read-only integrations the owner saves the checked edit in GitHub. Record that limitation. For a browser-only pilot skip the chat-specific checks.
 
-## Pass these checks before expanding
+## Prove it works
 
-| Test | Pass condition |
+| Check | Passing result |
 | --- | --- |
-| Ownership | Client owner and backup can manage the private copy. No reliance on a partner’s personal account. |
-| Everyday question | Two pilot users independently give the same steps. Chat cites the correct page and review date. |
-| Missing answer | An undocumented question gets an explicit gap and human handoff. |
-| Correction | A suggestion produces a draft. The new answer appears only after human review and refresh. |
-| Restricted content | Give a test staff page a harmless unique phrase. The limited assistant cannot retrieve it or name the staff source. Verify its file inventory, permissions and links too. |
-| Removal | Remove an authorized test user. They cannot reopen the resource in a fresh session. A remaining teammate still can. |
+| Ownership | The company and backup owner control access without an implementer login. |
+| Live read | A reader and editor ask the same question. Each gets the current page, review date and a link at the correct commit. |
+| Unknown answer | An undocumented question gets a clear gap and referral to the owner. |
+| Suggestion | A reader confirms the draft. A real issue appears in the correct private repo or the Bot says submission is unavailable. A reader cannot change files. |
+| Proposed edit | A named editor asks Grok for one change. After confirmation only that page changes on a new branch. The live answer stays the same. For enforced review, GitHub blocks merging without approval. For manual review, confirm the client accepts that writers can bypass it. |
+| Publish | A different person reviews and a human merges. Ask again in the original chat and from a second account. Both cite the new version without any file transfer. |
+| No access | An unauthorized test account cannot open the private source. A disconnected Bot must not answer from memory. Test only with fictional data. |
+| Departure | [Remove a test member](access.md#remove-access-and-prove-it). They lose access in both places. A remaining member still has access. |
 
-Record dates and pass/fail results in the client system. Skip chat-only checks for a browser-only pilot. If a test fails, keep the audience small and [resolve it](help.md) before expanding. Never test with a real secret or customer record.
+If a test fails, [resolve it](help.md) before expanding. Record which tests passed, with date and reviewer, in the client’s workspace.
 
-## Handoff
+## Hand it over
 
-- [ ] Client has the private link, assistant link if used, access list, review owner and next review date. They can approve a correction, invite one user and remove one user without help.
-- [ ] Transfer company-controlled resources and remove temporary access. [Run the exit checklist](access.md#remove-access-and-prove-it).
-- [ ] For additional audiences, get sign-off and repeat the process from a [separate blank copy](access.md#when-two-groups-should-see-different-things). Keep them closed until the tests pass.
+- [ ] Client has the private repository and Bot links, names of editors and reviewer, access list and next review date. Demonstrate one correction from question to merge.
+- [ ] Transfer administration and remove temporary access. [Run the exit checklist](access.md#remove-access-and-prove-it).
+- [ ] For another audience, obtain approval and start from a [separate clean copy](access.md#when-two-groups-should-see-different-things). Keep it closed until tested.
 
 ## Message for the setup owner
 
 ```text
-We’ll set up a private playbook your company owns. Please bring the person who manages your GitHub organization, one question your team gets all the time and a teammate who can try the answer. We’ll make the first page together and check that the right people can reach it. No customer files or passwords needed.
+We’ll set up a shared company brain in your company’s private GitHub repository. Please bring your GitHub admin, someone who knows the answer to a common question and a teammate who can try it. We’ll test a correction together and check that the team sees the update. No passwords or customer files needed.
 
 Open the setup guide at https://sixthsummit.github.io/company-brain-template/
 ```

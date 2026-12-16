@@ -2,20 +2,22 @@
 
 [Home](../README.md) · [Teammate instructions](team.md) · [Chat setup](assistant.md) · [Troubleshooting](help.md)
 
-**Can this person read every file, past version and proposed change?** If there is any doubt, give them a [question desk](assistant.md) containing only the pages they may see. A folder name, an AI instruction or a hidden link cannot limit what a repository reader can access.
+**Can this person read every file, past version and proposed change?** If there is any doubt, withhold access and [separate the audiences](#when-two-groups-should-see-different-things). A folder name, an AI instruction or a hidden link cannot limit what a repository reader can access.
+
+**One link for staff** is possible with a [dedicated read-only connection](staff-link.md). Use the roles below for the standard setup.
 
 ## Choose the smallest role
 
 | Person | Access |
 | --- | --- |
-| Teammate who asks questions | Invited user of the appropriate question desk. No GitHub access needed. |
-| Teammate who can see the whole playbook and its history | **Read** in the private organization repository. |
-| Trusted editor who can change files | **Write** in that repository. Without branch protection they can also change the default branch. |
+| Staff who ask questions or suggest changes | **Read** for the correct private repository. For chat, also invite them to the [Team Bot](assistant.md) as a Collaborator using their own GitHub login. |
+| Editor who proposes changes | **Write** in that repository, individual GitHub sign-in, [agreed review process](editor.md#before-the-first-edit) for Bot edits. |
+| Reviewer | A different person with **Write** who checks the exact change in GitHub. Keep this group small. |
 | Person responsible for access and settings | **Admin** for that repository. Keep a company backup. |
 | Implementation partner | Temporary, named access to the specific repository, usually Read or Write. Agree an end date. |
 | External group or other client | A separate, clean library and separately permissioned assistant, or no access. |
 
-These role choices assume an organization-owned repository. Avoid a shared password, shared personal token or shared staff GitHub account.
+These role choices assume an organization-owned repository. Review how GitHub app permissions, effective user roles and branch rules interact. The assistant’s instructions cannot enforce permissions. Avoid a shared password, shared personal token or shared staff GitHub account.
 
 ## Invite one reader or editor
 
@@ -45,7 +47,7 @@ Please tell me where you’d send a correction. If the link doesn’t open, tell
 
 1. Start from the **blank public template** again. [Create a second private copy](https://github.com/new?template_owner=SixthSummit&template_name=company-brain-template&name=partner-playbook&visibility=private) in the company organization. Confirm the owner and Private badge. Do not fork, rename or duplicate the staff repository.
 2. Have the approver review each page specifically for this group. Rewrite it for this audience, set **Audience** to **Partners**, and remove staff-only references, contacts, pricing, private links and record details. Never put restricted text in this repository, even in a draft or an old version.
-3. Use an independent assistant with **only** the approved partner pages. Give partners the assistant link only. Do not add partners to the staff team, give them GitHub keys or connect a staff account. Keep partner access off until the client authorizes it and the isolation test passes.
+3. Connect a separate, invite-only assistant to the partner repository. Change the configured audience everywhere to **Partners**. Use individual accounts with **Read** on that clean repository only. Never give partners a staff account, staff connection, staff team or staff Bot link. Keep partner access off until the client authorizes it and the isolation test passes.
 4. Test from a non-admin account. Check that staff-only questions produce no content, staff links fail, and the person cannot reach the staff assistant. If the provider cannot isolate the audience, keep access closed.
 
 ## Remove access and prove it

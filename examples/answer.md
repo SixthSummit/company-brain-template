@@ -1,6 +1,6 @@
 # How do I suggest a change?
 
-> **Fictional example only.** These are sample roles, dates and instructions. This file stays out of the assistant.
+> **Fictional example only.** These are sample roles, dates and instructions. The Bot ignores examples.
 
 - **Status** Example
 - **Audience** Staff
@@ -12,11 +12,11 @@
 
 ## Answer
 
-Send the operations lead a message in the team chat. Include the page title, the line that needs fixing and your suggested wording. Leave customer details out.
+Tell the company Bot the page title, your suggested wording and a source. Check the draft and confirm to submit a suggestion. If you don’t get an issue link, contact the operations lead in team chat. Leave customer details out.
 
 ## What happens next
 
-The general manager checks the change. The operations lead updates the playbook, replaces the assistant’s copy and replies in the same chat thread.
+The operations lead proposes the change in GitHub. The general manager reviews it. Once merged, the Bot reads the updated page the next time you ask.
 
 ---
 

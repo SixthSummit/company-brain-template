@@ -4,9 +4,9 @@
 
 | When | What to do |
 | --- | --- |
-| A question comes in | Search the playbook or ask the question desk. Point to the approved page and date. |
-| The answer is missing | Send the question to the owner. Add one follow-up to your existing task tracker. |
-| A rule changes | Update its one page. Review it, replace the assistant copy and retest. |
+| A question comes in | Search the playbook or ask the company Bot. Point to the approved page and date. |
+| The answer is missing | Ask for a [suggestion](team.md#i-found-a-mistake). Check for an existing issue before opening one. |
+| A rule changes | [Propose a change](editor.md), review and merge it, then ask the same question again. |
 | A new person joins | Issue their own access. Have them find the first answer without help. |
 | Every week | Review repeated questions, corrections and pages due soon. Choose the next useful answer. |
 | A role changes | Recheck access, transfer ownership and [test removal](access.md#remove-access-and-prove-it). |

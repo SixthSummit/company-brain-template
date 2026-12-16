@@ -14,7 +14,7 @@ Find out who may see the answer, the short answer, what to do in order, where to
 Read the answer back to me. Ask what someone new could misunderstand. Then produce a single Markdown draft with the question as its heading, followed by Status (Draft), Audience (Staff or Partners), Owner, Approved by (pending), Last reviewed (pending), Review by (pending), Source, Answer, Steps and When to ask for help. Show unresolved questions separately. Do not approve, publish, send or commit anything.
 ```
 
-Read the draft aloud. Ask someone who didn’t write it to follow the steps. Remove sensitive details and fix anything they had to guess. Save the clean version using [page review](review.md). Keep raw interviews outside this library. Follow company consent and retention rules for any recording.
+Read the draft aloud. Ask someone who didn’t write it to follow the steps. Remove sensitive details and fix anything they had to guess. Once approved, have an [editor propose a new page from chat](editor.md) or use [page review](review.md). Keep raw interviews outside this library. Follow company consent and retention rules for any recording.
 
 ## What to capture next
 

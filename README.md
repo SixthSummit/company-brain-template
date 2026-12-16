@@ -1,18 +1,27 @@
 # Company Brain
 
-A private playbook for the questions your team answers over and over. Start with one question, give it an owner, then let a teammate find the answer in a browser or ask your team’s AI assistant.
+One shared brain your company owns. Keep approved answers in a private GitHub repository. Ask Grok in chat, suggest a correction and review the change in GitHub. The next question uses the updated page. No second library to maintain.
 
 **[Start the guided setup →](https://sixthsummit.github.io/company-brain-template/)** · [Use the written instructions](guides/setup.md) · [I was invited](guides/team.md)
 
-> **Already have a private copy?** Open [the playbook](playbook/) in that copy. Everyone at the company uses the same one for their audience. Only the person setting it up needs the public template.
+> **Already using the brain?** [Connect your existing private repository](https://sixthsummit.github.io/company-brain-template/#connect) or open [the answers](playbook/) in your company’s copy. Keep the same files and history.
 
 ## Set up a team in three steps
 
 1. **Make a private copy.** [Open GitHub with Private preselected](https://github.com/new?template_owner=SixthSummit&template_name=company-brain-template&name=company-brain&visibility=private). Select your **company’s organization** as Owner, check **Private**, then create. [No organization yet?](guides/setup.md#1-choose-the-owner)
 2. **Answer one question.** In the new private copy, open [How do I suggest a change?](playbook/start-here.md), click the pencil, and fill in the blanks. Have the person responsible check the wording before marking it approved. [See a filled example](examples/answer.md).
-3. **Invite one person.** [Give them a shared assistant](guides/assistant.md) for approved answers only, or [invite them to GitHub with Read access](guides/access.md) if they can see the whole repository. Ask them where to suggest a change. They should find your exact instructions.
+3. **Connect the team.** [Invite a reader](guides/access.md) and [connect Grok to GitHub](guides/assistant.md) using individual work accounts. Enable **Reviewed edits** after [choosing a review method](guides/editor.md#before-the-first-edit). [Test one correction](guides/assistant.md#4-test-a-change) together.
 
-No terminal, plugins or AI subscription needed for the browser route. The assistant route needs a separate, approved workspace.
+### What happens when an answer changes?
+
+| Who | What they do |
+| --- | --- |
+| Teammate | “That step changed. Can you suggest a correction?” Check the wording and confirm before Grok submits a suggestion in the private repo. |
+| Editor | “Show me the change for issue #12.” Check it with the expert, then ask Grok to open a pull request. Editors can also start directly from a conversation. |
+| Reviewer | Check the proposed wording and the source in GitHub. Approve the final change and have an authorized person merge it. |
+| Everyone | Ask again. The Bot reads the current default branch and cites the updated page. |
+
+This is a setup kit. The company enables its own GitHub connection and review rules. If the connector can only read, keep using it for answers and have an owner save corrections in GitHub. Claude, ChatGPT, Codex and other approved tools can use the [same instructions](docs/prompts.md) when their connector supports the required actions. [GitHub in a browser](guides/team.md) also works without an AI subscription.
 
 ## What should we put in it?
 
@@ -23,7 +32,7 @@ No terminal, plugins or AI subscription needed for the browser route. The assist
 | Explain what we do, who owns what, and where work lives | [Company](templates/company.md) · [Systems and roles](templates/systems.md) |
 | Make drafts sound like us | [Voice, audience and offers](templates/voice.md) |
 | Help a new teammate do a job consistently | [Reusable AI task](templates/skill.md) · [Daily and weekly routine](guides/routine.md) |
-| Talk through a correction in a private chat | [Owner prompt and optional GitHub connection](guides/editor.md) |
+| Talk through a correction in a private chat | [Editor prompts and pull requests](guides/editor.md) |
 | Approve an edit, retire a page or fix an incorrect answer | [Page review](guides/review.md) |
 | Set up a second audience or remove access | [Access and exit checklist](guides/access.md) |
 | Run this with a client | [Implementation checklist and handoff](guides/rollout.md) |
@@ -34,4 +43,4 @@ Keep active customer records in your CRM, documents in their approved file store
 
 **One private repository per audience.** People with repository access can see drafts and history. Use another clean private copy and another assistant for a restricted audience. Never turn a populated copy public. Share the [blank template](https://github.com/SixthSummit/company-brain-template) with the next company.
 
-This template supplies the playbook and instructions. Creating a copy does not connect tools, grant access, or send data to an AI. Copies don’t automatically receive changes from this project.
+Copies are independent. Updating the public template does not change an existing private brain.

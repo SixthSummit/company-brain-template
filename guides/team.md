@@ -1,31 +1,33 @@
-# I was invited
+# Use the company brain
 
-Your team already has a playbook. **Use the link your teammate sent you.** If it points to the public template, ask for the private playbook or assistant link. You do not need to create a copy.
+[Home](../README.md) · [Help with access](help.md)
 
-## I got a chat link
+Use the invitations from your team. Everyone uses the same brain. You don’t need to make a copy.
 
-1. Sign into the work account your teammate invited. Open their link. If using a shared Grok Team Bot, choose **Add** to keep it in the sidebar.
-2. Start a new chat and ask the question below. You can use plain language.
-3. Check the named source and date. If something looks wrong, use the correction message below. Confirm important decisions with the person responsible.
+**Your admin sent only a read-only Bot link?** Open it with your work account and choose **Add**. Ask the question below. Send any draft correction to the named contact. You can skip GitHub sign-in on this route.
+
+## Open it once
+
+1. Accept the GitHub invitation with your own work account. Check the company name and **Private** badge. Complete company sign-in if asked.
+2. Open the private Grok Team Bot link. Choose **Add**. In your own chat, authorize **GitHub** with the same work account when prompted. If needed, open **Connect apps → GitHub**. Never share a password or code.
+3. Start with this question. Check the page title, date and source link. If you don’t have a Bot link, open **playbook → start-here.md** in the private repository.
 
 ```text
-How do I suggest a change to our playbook? Who do I tell, where, and what should I include? Name the page and its review date.
+How do I suggest a change? Who do I tell, where, and what should I include? Show the current GitHub page and review date.
 ```
-
-## I got a GitHub invitation
-
-1. Sign in to GitHub with the invited account, verify your email, and accept the invitation. Complete your company sign-in if prompted.
-2. Open the private link your teammate sent, check the company name and **Private** badge, then open **playbook → start-here.md**. Bookmark the playbook folder.
-3. To find another answer, open a file in that folder or press **t** on the repository page to search by filename. Use the current default branch. Check **Approved**, the audience and the review date. Skip drafts and expired pages.
 
 ## I found a mistake
 
-Send this to the playbook owner through your usual internal channel. Leave customer details out.
+Tell the Bot what changed. Use a made-up example. Leave out customer details and confidential information.
 
 ```text
-I found a possible issue on [page title].
-The line about [topic] seems off because [reason].
-I’d suggest [new wording]. You can check it against [source].
+The answer about [topic] needs a correction. I think it should say [new wording]. Check with [role or source]. Show me the suggestion before you submit it.
 ```
 
-If a link fails, tell your team admin the account and error you saw. Do not send login codes or ask someone to share a password. [More help](help.md).
+- Check the draft, destination and who can read it. Confirm only if it is safe to share with everyone in that private repo. A GitHub **issue** is a suggestion. The existing answer stays in place during review.
+- Look for a link to the issue. If there’s no link, check **Issues** in the private repo. If it’s missing, choose **New issue → Suggest a change** or use the contact in **start-here.md**. Avoid sending the same suggestion twice.
+- Once an editor and reviewer finish the change, ask again. The Bot should cite the updated page. If the page is unavailable or outdated, check with its owner.
+
+## I only use GitHub
+
+Open the private link and look in **playbook** on the default branch. Press **t** to search by filename. Check **Approved**, audience and review dates. Skip examples, drafts, proposed changes and expired answers. Use the same Issues option above for corrections.

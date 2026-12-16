@@ -98,6 +98,7 @@ button, .button {
 button:not(:disabled):hover, .button:hover { background: var(--hover); color: white; }
 button:disabled { cursor: default; color: #455c54; background: #d8e3da; }
 .button span, button span { font-weight: 400; font-size: 19px; line-height: 1; }
+button .action-name { font: inherit; }
 .quiet, .text-button, .back, summary { font-size: 14px; font-weight: 620; }
 .text-button, .back { color: var(--accent); min-height: 38px; background: transparent; padding: 0; border-radius: 0; }
 .text-button { margin-top: 6px; text-decoration: underline; text-underline-offset: 3px; }
@@ -132,6 +133,7 @@ fieldset label:has(:checked) { background: #ebf4ec; border-color: var(--accent);
 fieldset strong { display: block; color: var(--ink); font-size: 16px; }
 .preview, .notice { border: 1px solid var(--line); border-radius: 14px; background: var(--wash); padding: 20px; margin-top: 22px; overflow-wrap: anywhere; font-size: 15px; }
 .notice { background: #e3f2e5; border-color: #a0bcac; }
+.preview .field { margin-top: 14px; }
 .preview .label { font-size: 11px; margin-bottom: 9px; }
 .preview h2, .notice h2 { margin: 0; }
 #invite { white-space: pre-line; }

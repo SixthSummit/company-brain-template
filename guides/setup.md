@@ -2,7 +2,9 @@
 
 [Home](../README.md) · [Invited teammate](team.md) · [Guided setup](https://sixthsummit.github.io/company-brain-template/)
 
-You need a browser, your own GitHub login and one person who knows how the team works. Only the person setting this up needs GitHub if everyone else will use a shared assistant.
+You need a company GitHub organization, a person who knows the answer and one teammate to test it. The standard setup uses individual GitHub accounts. For a company-managed read-only connection, see [staff access with just a Bot link](staff-link.md). For reviewed edits, the editor and reviewer must be different people.
+
+**Already have a private brain?** [Connect the same repository](https://sixthsummit.github.io/company-brain-template/#connect). Skip to step 4 if it already contains an approved Staff page.
 
 ## 1. Choose the owner
 
@@ -32,16 +34,13 @@ Start with “How do I suggest a change?” It gives everyone a way to fix the n
 
 ## 4. Give someone access
 
-Pick **one** first. You can add the other later.
-
-| They need | Do this |
-| --- | --- |
-| An answer in chat, no GitHub login | [Set up the question desk](assistant.md). Share only the approved page with a restricted assistant. |
-| To browse everything, including history and draft changes | [Invite them as a reader](access.md). Send the private playbook link after they accept. |
+1. Confirm the person may see this repository’s whole history and proposed changes. [Invite a reader](access.md) with their own account. Give Write only to your named editors and reviewers.
+2. [Connect your shared Grok Bot](assistant.md) or use another approved assistant with live GitHub access. Choose individual accounts and give your teammate the private Bot link. For GitHub without chat, send the private playbook link instead.
+3. For edits from chat, [choose a review method](editor.md#before-the-first-edit) and check the confirmation to enable **Reviewed edits**. The Bot can propose a change on a branch. Only a human publishes. With **Suggestions only**, have the owner save a reviewed correction directly in GitHub.
 
 ## 5. Try it from their account
 
-Ask your teammate to open the link on their own account and find **“How do I suggest a change?”** They should give you the right role and channel. If they use chat, ask them to request the source and then ask a question you haven’t documented. It should say there’s no approved answer.
+Ask **“How do I suggest a change?”** Check the role, channel and source. Have an editor propose one small clarification. It should appear in answers only after review and publication on the default branch. Ask again from a second account. [See the complete test](assistant.md#4-test-a-change).
 
 [Fix a setup issue](help.md) · [Add your next answer](interview.md) · [Full handoff test](rollout.md)
 

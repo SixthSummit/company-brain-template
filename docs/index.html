@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
-  <meta name="description" content="Create a private company playbook, add one useful answer and invite a teammate. No terminal needed.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="Give your team one shared company brain. Connect Grok to a private GitHub repository and review changes in one place.">
   <title>Company Brain · Setup guide</title>
   <link rel="icon" href="mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
@@ -19,56 +19,60 @@
       <a href="https://github.com/SixthSummit/company-brain-template" target="_blank" rel="noopener noreferrer" class="template-link">View template <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
-  <noscript><p>Use the <a href="https://github.com/SixthSummit/company-brain-template/blob/main/guides/setup.md">written guide</a> to set up your private playbook without JavaScript.</p></noscript>
+  <noscript><p>Use the <a href="https://github.com/SixthSummit/company-brain-template/blob/main/guides/setup.md">written guide</a> to set up your private brain without JavaScript.</p></noscript>
   <main>
     <aside>
       <div id="progress">
         <p class="label">Owner setup</p>
         <ol aria-label="Setup progress">
           <li aria-current="step"><span>1</span>Private copy</li>
-          <li><span>2</span>First answer</li>
+          <li id="answer-step"><span>2</span>First answer</li>
           <li><span>3</span>Team access</li>
           <li><span>4</span>First test</li>
         </ol>
       </div>
       <div id="reader-label" hidden>
         <p class="label">Team guide</p>
-        <p class="aside-note">Your team already has a playbook. Use the invitation you received.</p>
+        <p class="aside-note">Your team already has a brain. Use the invitation you received.</p>
       </div>
       <img class="illustration" src="folder.svg" alt="" width="300" height="244">
     </aside>
     <div class="canvas">
       <section id="step-1" aria-labelledby="head-1">
-        <p class="label">Step 1 of 4</p>
+        <p class="label" id="label-1">Step 1 of 4</p>
         <h1 id="head-1" tabindex="-1">Make a private copy.</h1>
-        <p class="intro">Create one playbook your company owns. If your team will use chat, only the person setting up the playbook needs GitHub.</p>
-        <div class="launch">
-          <a class="button" href="https://github.com/new?template_owner=SixthSummit&amp;template_name=company-brain-template&amp;name=company-brain&amp;visibility=private" target="_blank" rel="noopener noreferrer">Open GitHub setup <span aria-hidden="true">↗</span></a>
-          <a class="quiet" href="https://github.com/SixthSummit/company-brain-template/blob/main/guides/setup.md#1-choose-the-owner" target="_blank" rel="noopener noreferrer">New to GitHub?</a>
+        <p class="intro">One shared brain, owned by your company. Keep the answers in GitHub. Your team can ask Grok questions and suggest changes in chat.</p>
+        <div id="new-brain">
+          <div class="launch">
+            <a class="button" href="https://github.com/new?template_owner=SixthSummit&amp;template_name=company-brain-template&amp;name=company-brain&amp;visibility=private" target="_blank" rel="noopener noreferrer">Open GitHub setup <span aria-hidden="true">↗</span></a>
+            <a class="quiet" href="https://github.com/SixthSummit/company-brain-template/blob/main/guides/setup.md#1-choose-the-owner" target="_blank" rel="noopener noreferrer">New to GitHub?</a>
+          </div>
+          <ol class="steps">
+            <li>Set <strong>Owner</strong> to your company’s GitHub organization.</li>
+            <li>Keep <strong>Private</strong> selected and choose <strong>Create repository</strong>.</li>
+            <li>Copy the new page’s address and come back here.</li>
+          </ol>
+          <p class="small">Already set up? <a href="#connect">Connect an existing brain</a></p>
         </div>
-        <ol class="steps">
-          <li>Set <strong>Owner</strong> to your company’s GitHub organization.</li>
-          <li>Keep <strong>Private</strong> selected and choose <strong>Create repository</strong>.</li>
-          <li>Copy the new page’s address and come back here.</li>
-        </ol>
+        <p class="hint" id="existing-brain" hidden>Use your existing private repository with an approved Staff page. <a href="#owner">Start a new brain instead</a></p>
         <div class="rule"></div>
         <label class="field" for="repo">Your private repository link</label>
         <input type="url" id="repo" placeholder="https://github.com/example/brain" autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="local-note error">
-        <p class="small" id="local-note">Your link stays in this tab. Check the permissions on GitHub.</p>
+        <p class="small" id="local-note">This guide uses the link in this tab to fill in your instructions. You control access in GitHub.</p>
         <p class="error" id="error" role="alert" hidden></p>
         <label class="check"><input type="checkbox" id="private"><span>I see my company as the owner and the <strong>Private</strong> badge.</span></label>
-        <div class="actions right"><button type="button" id="to-2">Add the first answer <span aria-hidden="true">→</span></button></div>
+        <div class="actions right"><button type="button" id="to-2"><span class="action-name" id="next-label">Add the first answer</span> <span aria-hidden="true">→</span></button></div>
       </section>
 
       <section id="step-2" aria-labelledby="head-2" hidden>
         <p class="label">Step 2 of 4</p>
         <h1 id="head-2" tabindex="-1">Write one useful answer.</h1>
-        <p class="intro">Start with a question everyone can use. Choose your team’s real process or edit the draft inside GitHub.</p>
+        <p class="intro">Give people a way to fix an answer. Choose who checks suggestions and how to reach them if chat is unavailable.</p>
         <div class="pair">
           <div><label class="field" for="owner">Who reviews changes?</label>
             <select id="owner"><option>Operations lead</option><option>Team lead</option><option>Business owner</option><option>Office manager</option><option>Department lead</option></select>
           </div>
-          <div><label class="field" for="route">How should people ask?</label>
+          <div><label class="field" for="route">Backup contact method</label>
             <select id="route"><option>Team chat</option><option>Email</option><option>Help desk</option><option>Weekly team meeting</option></select>
           </div>
         </div>
@@ -90,34 +94,47 @@
       </section>
 
       <section id="step-3" aria-labelledby="head-3" hidden>
-        <p class="label">Step 3 of 4</p>
-        <h1 id="head-3" tabindex="-1">Invite one teammate.</h1>
-        <p class="intro">Start with a single staff member. Only share material they have permission to see.</p>
+        <p class="label" id="label-3">Step 3 of 4</p>
+        <h1 id="head-3" tabindex="-1">Connect your team.</h1>
+        <p class="intro">Start with one teammate who can see this entire repository, including suggestions, drafts and history.</p>
         <fieldset>
-          <legend>How will they use the playbook?</legend>
-          <label><input type="radio" name="mode" value="chat" checked><span><strong>Ask in chat</strong>Approved pages only</span></label>
-          <label><input type="radio" name="mode" value="github"><span><strong>Browse GitHub</strong>Full files and history</span></label>
+          <legend>How will they use the brain?</legend>
+          <label><input type="radio" name="mode" value="chat" checked><span><strong>Ask Grok</strong>Live answers from GitHub</span></label>
+          <label><input type="radio" name="mode" value="github"><span><strong>Browse GitHub</strong>Read in a browser</span></label>
         </fieldset>
+        <p class="hint"><a class="repo-link" data-path="/settings/access" target="_blank" rel="noopener noreferrer">Invite a teammate on GitHub ↗</a> under <strong>Collaborators &amp; teams → Add people</strong>. Choose <strong>Read</strong> and have them accept. <a href="https://github.com/SixthSummit/company-brain-template/blob/main/guides/access.md" target="_blank" rel="noopener noreferrer">Check roles</a><br><a href="https://github.com/SixthSummit/company-brain-template/blob/main/guides/staff-link.md" target="_blank" rel="noopener noreferrer">Can staff use just a Bot link?</a></p>
         <div id="chat-mode">
           <ol class="steps">
-            <li>Open the <a class="repo-link" data-path="/blob/main/playbook/start-here.md" target="_blank" rel="noopener noreferrer">approved page</a> and choose <strong>Download raw file</strong>.</li>
-            <li>Create an invite-only assistant in your approved AI workspace. Copy the instructions below and attach just that file. Leave apps and shared logins off.</li>
-            <li>Invite your teammate as a chat user. Replace the bracketed text in the message below with the shared assistant link.</li>
+            <li>In Grok Bot, open <strong>Connect apps → GitHub</strong>. Use individual work accounts. Keep shared logins off.</li>
+            <li>Create an invite-only Team Bot or open your existing one. Paste the instructions below into its job. Keep all answers in GitHub.</li>
+            <li>Choose <strong>Share → People you invite</strong>. Add your teammate as a collaborator and copy the Bot link for the message below.</li>
           </ol>
+          <div class="preview">
+            <p class="label">Editor access</p>
+            <h2>Propose changes from chat</h2>
+            <p>Grok can open a pull request for an editor. A second person checks it before merging.</p>
+            <p><a class="repo-link" data-path="/settings/rules" target="_blank" rel="noopener noreferrer">Open repository rules ↗</a> · <a href="https://github.com/SixthSummit/company-brain-template/blob/main/guides/editor.md#before-the-first-edit" target="_blank" rel="noopener noreferrer">Set up required review</a></p>
+            <label class="field" for="review-method">How will you review edits?</label>
+            <select id="review-method">
+              <option value="required">GitHub requires approval</option>
+              <option value="manual">Manual review</option>
+            </select>
+            <p class="hint" id="manual-warning" hidden>Without a GitHub rule, anyone with Write can change the live page directly. Bot instructions cannot prevent that.</p>
+            <label class="check"><input type="checkbox" id="reviewed"><span id="review-confirm"></span></label>
+            <p class="small" id="edit-state" role="status"></p>
+          </div>
           <div class="launch">
-            <button type="button" class="secondary" data-copy="bot-text">Copy instructions</button>
+            <button type="button" data-copy="bot-text" id="copy-bot" disabled>Copy Bot instructions</button>
             <a class="quiet" href="https://github.com/SixthSummit/company-brain-template/blob/main/guides/assistant.md" target="_blank" rel="noopener noreferrer">Grok and other assistants ↗</a>
           </div>
-          <details><summary>Read assistant instructions</summary><pre id="bot-text"></pre></details>
-          <p class="small">When an answer changes, replace the old file and test again.</p>
+          <p id="prompt-error" class="hint" hidden>Use the <a href="https://github.com/SixthSummit/company-brain-template/blob/main/docs/prompts.md" target="_blank" rel="noopener noreferrer">plain text instructions</a> and replace ORG/REPO with your private repository name.</p>
+          <details id="prompt-preview"><summary>Read Bot instructions</summary><pre id="bot-text"></pre></details>
+          <details><summary>Moving from uploaded files?</summary>
+            <p>Test the GitHub connection privately. Remove old attachments and duplicate policy memories, replace the old instructions and repeat the test before inviting staff. Keep the answers in your private repository.</p>
+          </details>
         </div>
         <div id="github-mode" hidden>
-          <ol class="steps">
-            <li><a class="repo-link" data-path="/settings/access" target="_blank" rel="noopener noreferrer">Open repository access</a> in <strong>Settings → Collaborators &amp; teams</strong>.</li>
-            <li>Choose <strong>Add people</strong>. Confirm their GitHub username and choose <strong>Read</strong>. They’ll need to accept the invitation.</li>
-            <li>Check the effective role and send the message below. Readers can see drafts and history.</li>
-          </ol>
-          <p class="small"><a href="https://github.com/SixthSummit/company-brain-template/blob/main/guides/access.md" target="_blank" rel="noopener noreferrer">Invite a group or restrict another audience ↗</a></p>
+          <p class="small">Check their effective role is Read. They can open a suggestion in <a class="repo-link" data-path="/issues/new/choose" target="_blank" rel="noopener noreferrer">Issues ↗</a> if enabled. Only invite people who can see the full history.</p>
         </div>
         <div class="preview">
           <p class="label">Welcome message</p><p id="invite"></p>
@@ -127,36 +144,44 @@
       </section>
 
       <section id="step-4" aria-labelledby="head-4" hidden>
-        <p class="label">Step 4 of 4</p>
+        <p class="label" id="label-4">Step 4 of 4</p>
         <h1 id="head-4" tabindex="-1">Try it together.</h1>
         <p class="intro">Ask your teammate to use their own account. Check each item as you go.</p>
         <div class="preview">
           <p class="label">Ask this question</p>
-          <h2 id="test-text">How do I suggest a change? Who do I tell and where?</h2>
+          <h2 id="test-text">How do I suggest a change? Give me the page, review date and GitHub source.</h2>
           <button type="button" class="text-button" data-copy="test-text">Copy question</button>
+        </div>
+        <div id="test-edit" class="preview">
+          <p class="label">Prove a change reaches the team</p>
+          <p id="test-action"></p>
+          <button type="button" class="text-button" data-copy="test-action">Copy correction prompt</button>
+          <p class="small" id="publish-step"></p>
         </div>
         <div id="checks">
           <label class="check"><input type="checkbox"><span>They opened the private resource using their own sign-in.</span></label>
           <label class="check"><input type="checkbox"><span>They found the right contact, channel and page date.</span></label>
           <label class="check"><input type="checkbox"><span id="scope-test"></span></label>
+          <label class="check"><input type="checkbox"><span id="change-test"></span></label>
         </div>
         <div class="notice" id="success" hidden>
-          <h2>Your first answer is live.</h2>
-          <p>Bookmark <a class="repo-link" data-path="/tree/main/playbook" target="_blank" rel="noopener noreferrer">your private playbook</a>. Next, <a href="https://github.com/SixthSummit/company-brain-template/blob/main/guides/interview.md" target="_blank" rel="noopener noreferrer">interview a teammate</a> about one question they answer every week.</p>
+          <h2>Your team verified the change.</h2>
+          <p>Bookmark <a class="repo-link" data-path="/tree/HEAD/playbook" target="_blank" rel="noopener noreferrer">your private brain</a>. Next, <a href="https://github.com/SixthSummit/company-brain-template/blob/main/guides/interview.md" target="_blank" rel="noopener noreferrer">interview a teammate</a> about one question they answer every week.</p>
         </div>
-        <p class="hint">Before expanding, <a href="https://github.com/SixthSummit/company-brain-template/blob/main/guides/access.md#remove-access-and-prove-it" target="_blank" rel="noopener noreferrer">practice removing access</a>. Give other audiences a separate private playbook and assistant.</p>
+        <p class="hint">Before expanding, <a href="https://github.com/SixthSummit/company-brain-template/blob/main/guides/access.md#remove-access-and-prove-it" target="_blank" rel="noopener noreferrer">practice removing access</a>. Give other audiences a separate private brain and assistant.</p>
         <div class="actions"><button class="back" type="button" data-step="3">← Back</button><a class="quiet" href="https://github.com/SixthSummit/company-brain-template/blob/main/guides/rollout.md" target="_blank" rel="noopener noreferrer">Client handoff checklist ↗</a></div>
       </section>
       <section id="invited" aria-labelledby="head-5" hidden>
         <p class="label">For teammates</p>
         <h1 id="head-5" tabindex="-1">Use your invitation.</h1>
         <p class="intro">Open the private link your team sent you. You don’t need to make another copy.</p>
-        <h2>I got a chat link</h2>
-        <p>Sign into the invited work account, open the assistant and start a new chat. Ask the question below and check the source.</p>
-        <h2>I got a GitHub invitation</h2>
-        <p>Accept the invite with your own account. Open the company’s private link and select <strong>playbook → start-here.md</strong>. Look for the approved answer and its review date.</p>
+        <p class="small">Only got a read-only Bot link? Open it in Grok and ask the question below. You can skip GitHub sign-in.</p>
+        <h2>1. Accept the GitHub invitation</h2>
+        <p>Sign in with your invited work account. Accept the invitation. Check the company name and <strong>Private</strong> badge. If you only use GitHub, open <strong>playbook → start-here.md</strong>.</p>
+        <h2>2. If you use chat, open the Bot link</h2>
+        <p>Choose <strong>Add</strong> in Grok. In your own chat, connect GitHub with your work account when prompted. Ask the question below and check the cited page.</p>
         <div class="preview"><p class="label">Your first question</p><p id="reader-text">How do I suggest a change? Name the person or role to contact, the channel, the page title and the review date.</p><button class="text-button" type="button" data-copy="reader-text">Copy question</button></div>
-        <p class="hint">Only have this public guide? Ask the setup owner for the private link. Don’t paste credentials or customer details into chat.</p>
+        <p class="hint">Found a mistake? Ask for a correction and check the suggested wording before submitting it. Only have this public guide? Ask the setup owner for the private link. Don’t paste credentials or customer details into chat.</p>
       </section>
       <p class="feedback" role="status" id="feedback"></p>
     </div>

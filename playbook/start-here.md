@@ -10,8 +10,8 @@
 
 ## Answer
 
-Send a message to [role] in [channel]. Include the page title, the line that needs fixing and your suggested wording. Leave customer details out.
+Ask the company Bot to draft a correction. Include the page title, suggested wording and a source. Check it before confirming. If you have no Bot or no issue link, contact [role] in [channel]. Leave customer details out.
 
 ## What happens next
 
-[Who checks the suggestion, where the approved update appears and how the team hears about it.]
+[Who checks the suggestion and how the team hears about it.] The approved answer lives in GitHub. Ask again after the change is merged.

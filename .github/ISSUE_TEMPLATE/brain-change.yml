@@ -1,0 +1,33 @@
+name: Suggest a change
+description: Correct an answer or request a missing one in your company's private brain.
+title: "[Brain] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Check the company name and Private badge first.** If this is a public template, close this page.
+        Everyone with repository access can see this suggestion. Leave out customer details, credentials, files and transcripts.
+  - type: input
+    id: question
+    attributes:
+      label: Which question or page?
+      placeholder: How do I suggest a change?
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: What should the answer say?
+      description: Describe what changed or what is missing. Use a made-up example if helpful.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Who or what can confirm it?
+      description: Give a role or a document title. Leave private links out.
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: A suggestion stays separate from the current answer until a person checks it and the change is merged.
