@@ -57,6 +57,8 @@ Check that it names the page and review date. If an answer looks off, reply to m
 
 ## 4. Keep it current
 
+An owner can [propose a correction in a private chat](editor.md) without giving the question desk editing rights.
+
 **Uploaded files are snapshots.** After a page changes, have the owner replace the old file, remove superseded copies and test the changed answer in a fresh chat. Remove retired or overdue pages immediately. Check for stale shared memory. If you cannot verify removal, retire that assistant and set up a clean one before sharing again.
 
 For a live connection, ask your admin to restrict a read-only identity to a separate repository containing only approved, audience-safe material, including its history. Check exactly what a shared connection can read. Keep the file route if you cannot enforce this. Never share an owner’s personal account or token.

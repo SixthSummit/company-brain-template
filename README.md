@@ -23,6 +23,7 @@ No terminal, plugins or AI subscription needed for the browser route. The assist
 | Explain what we do, who owns what, and where work lives | [Company](templates/company.md) · [Systems and roles](templates/systems.md) |
 | Make drafts sound like us | [Voice, audience and offers](templates/voice.md) |
 | Help a new teammate do a job consistently | [Reusable AI task](templates/skill.md) · [Daily and weekly routine](guides/routine.md) |
+| Talk through a correction in a private chat | [Owner prompt and optional GitHub connection](guides/editor.md) |
 | Approve an edit, retire a page or fix an incorrect answer | [Page review](guides/review.md) |
 | Set up a second audience or remove access | [Access and exit checklist](guides/access.md) |
 | Run this with a client | [Implementation checklist and handoff](guides/rollout.md) |

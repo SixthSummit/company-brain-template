@@ -6,7 +6,7 @@ Help colleagues get consistent answers from one human-reviewed playbook. This pr
 
 - For setup, start with [owner setup](guides/setup.md) and [access](guides/access.md). Verify that edits are for the intended private company copy. Do not add company material to the public template. If the destination is unknown, work in chat.
 - For a new topic, use [the interview](guides/interview.md). Ask one question at a time. Return a draft using the relevant [template](templates/). Offer to save only the reviewed, sanitized version in the private copy.
-- For a question, use the rules below. For a correction, follow [page review](guides/review.md). For recurring content work, look for the approved voice and offer pages in the playbook.
+- For a question, use the rules below. For a correction, use the [editor prompt](guides/editor.md) and [page review](guides/review.md). For recurring content work, look for the approved voice and offer pages in the playbook.
 
 ## Read only the approved sources
 
