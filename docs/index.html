@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="Create a private company playbook, add one useful answer and invite a teammate. No terminal needed.">
+  <title>Company Brain · Setup guide</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="setup.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="./"><img src="mark.svg" width="35" height="35" alt="">Company Brain</a>
+    <nav aria-label="Tools">
+      <a id="switch-mode" href="#invited">I was invited</a>
+      <a href="https://github.com/corsilva94/company-brain-template" target="_blank" rel="noopener noreferrer" class="template-link">View template <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <noscript><p>Use the <a href="https://github.com/corsilva94/company-brain-template/blob/main/guides/setup.md">written guide</a> to set up your private playbook without JavaScript.</p></noscript>
+  <main>
+    <aside>
+      <div id="progress">
+        <p class="label">Owner setup</p>
+        <ol aria-label="Setup progress">
+          <li aria-current="step"><span>1</span>Private copy</li>
+          <li><span>2</span>First answer</li>
+          <li><span>3</span>Team access</li>
+          <li><span>4</span>First test</li>
+        </ol>
+      </div>
+      <div id="reader-label" hidden>
+        <p class="label">Team guide</p>
+        <p class="aside-note">Your team already has a playbook. Use the invitation you received.</p>
+      </div>
+      <img class="illustration" src="folder.svg" alt="" width="300" height="244">
+    </aside>
+    <div class="canvas">
+      <section id="step-1" aria-labelledby="head-1">
+        <p class="label">Step 1 of 4</p>
+        <h1 id="head-1" tabindex="-1">Make a private copy.</h1>
+        <p class="intro">Create one playbook your company owns. If your team will use chat, only the person setting up the playbook needs GitHub.</p>
+        <div class="launch">
+          <a class="button" href="https://github.com/new?template_owner=corsilva94&amp;template_name=company-brain-template&amp;name=company-brain&amp;visibility=private" target="_blank" rel="noopener noreferrer">Open GitHub setup <span aria-hidden="true">↗</span></a>
+          <a class="quiet" href="https://github.com/corsilva94/company-brain-template/blob/main/guides/setup.md#1-choose-the-owner" target="_blank" rel="noopener noreferrer">New to GitHub?</a>
+        </div>
+        <ol class="steps">
+          <li>Set <strong>Owner</strong> to your company’s GitHub organization.</li>
+          <li>Keep <strong>Private</strong> selected and choose <strong>Create repository</strong>.</li>
+          <li>Copy the new page’s address and come back here.</li>
+        </ol>
+        <div class="rule"></div>
+        <label class="field" for="repo">Your private repository link</label>
+        <input type="url" id="repo" placeholder="https://github.com/example/brain" autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="local-note error">
+        <p class="small" id="local-note">Your link stays in this tab. Check the permissions on GitHub.</p>
+        <p class="error" id="error" role="alert" hidden></p>
+        <label class="check"><input type="checkbox" id="private"><span>I see my company as the owner and the <strong>Private</strong> badge.</span></label>
+        <div class="actions right"><button type="button" id="to-2">Add the first answer <span aria-hidden="true">→</span></button></div>
+      </section>
+
+      <section id="step-2" aria-labelledby="head-2" hidden>
+        <p class="label">Step 2 of 4</p>
+        <h1 id="head-2" tabindex="-1">Write one useful answer.</h1>
+        <p class="intro">Start with a question everyone can use. Choose your team’s real process or edit the draft inside GitHub.</p>
+        <div class="pair">
+          <div><label class="field" for="owner">Who reviews changes?</label>
+            <select id="owner"><option>Operations lead</option><option>Team lead</option><option>Business owner</option><option>Office manager</option><option>Department lead</option></select>
+          </div>
+          <div><label class="field" for="route">How should people ask?</label>
+            <select id="route"><option>Team chat</option><option>Email</option><option>Help desk</option><option>Weekly team meeting</option></select>
+          </div>
+        </div>
+        <div class="preview">
+          <p class="label" id="preview-state">Draft</p>
+          <h2>How do I suggest a change?</h2>
+          <p id="answer"></p>
+          <p id="follow-up"></p>
+        </div>
+        <label class="check"><input type="checkbox" id="approved"><span>The selected reviewer approved this wording for staff today and will check it again in 90 days.</span></label>
+        <div class="launch">
+          <button type="button" data-copy="page-content">Copy page</button>
+          <a class="quiet repo-link" data-path="/edit/main/playbook/start-here.md" target="_blank" rel="noopener noreferrer">Edit on GitHub ↗</a>
+        </div>
+        <details><summary>View the text to paste</summary><pre id="page-content"></pre></details>
+        <p class="hint">In the GitHub editor, select all the text, paste the page and choose <strong>Commit changes</strong>. If it’s a draft, <a href="https://github.com/corsilva94/company-brain-template/blob/main/guides/review.md" target="_blank" rel="noopener noreferrer">get it reviewed</a> first.</p>
+        <label class="check"><input id="saved" type="checkbox"><span>I checked the <a class="repo-link" data-path="/blob/main/playbook/start-here.md" target="_blank" rel="noopener noreferrer">saved page</a> and it’s approved for staff.</span></label>
+        <div class="actions"><button class="back" type="button" data-step="1">← Back</button><button type="button" id="to-3" disabled>Set up access <span aria-hidden="true">→</span></button></div>
+      </section>
+
+      <section id="step-3" aria-labelledby="head-3" hidden>
+        <p class="label">Step 3 of 4</p>
+        <h1 id="head-3" tabindex="-1">Invite one teammate.</h1>
+        <p class="intro">Start with a single staff member. Only share material they have permission to see.</p>
+        <fieldset>
+          <legend>How will they use the playbook?</legend>
+          <label><input type="radio" name="mode" value="chat" checked><span><strong>Ask in chat</strong>Approved pages only</span></label>
+          <label><input type="radio" name="mode" value="github"><span><strong>Browse GitHub</strong>Full files and history</span></label>
+        </fieldset>
+        <div id="chat-mode">
+          <ol class="steps">
+            <li>Open the <a class="repo-link" data-path="/blob/main/playbook/start-here.md" target="_blank" rel="noopener noreferrer">approved page</a> and choose <strong>Download raw file</strong>.</li>
+            <li>Create an invite-only assistant in your approved AI workspace. Copy the instructions below and attach just that file. Leave apps and shared logins off.</li>
+            <li>Invite your teammate as a chat user. Replace the bracketed text in the message below with the shared assistant link.</li>
+          </ol>
+          <div class="launch">
+            <button type="button" class="secondary" data-copy="bot-text">Copy instructions</button>
+            <a class="quiet" href="https://github.com/corsilva94/company-brain-template/blob/main/guides/assistant.md" target="_blank" rel="noopener noreferrer">Grok and other assistants ↗</a>
+          </div>
+          <details><summary>Read assistant instructions</summary><pre id="bot-text"></pre></details>
+          <p class="small">When an answer changes, replace the old file and test again.</p>
+        </div>
+        <div id="github-mode" hidden>
+          <ol class="steps">
+            <li><a class="repo-link" data-path="/settings/access" target="_blank" rel="noopener noreferrer">Open repository access</a> in <strong>Settings → Collaborators &amp; teams</strong>.</li>
+            <li>Choose <strong>Add people</strong>. Confirm their GitHub username and choose <strong>Read</strong>. They’ll need to accept the invitation.</li>
+            <li>Check the effective role and send the message below. Readers can see drafts and history.</li>
+          </ol>
+          <p class="small"><a href="https://github.com/corsilva94/company-brain-template/blob/main/guides/access.md" target="_blank" rel="noopener noreferrer">Invite a group or restrict another audience ↗</a></p>
+        </div>
+        <div class="preview">
+          <p class="label">Welcome message</p><p id="invite"></p>
+          <button type="button" class="text-button" data-copy="invite">Copy message</button>
+        </div>
+        <div class="actions"><button class="back" type="button" data-step="2">← Back</button><button type="button" data-step="4">Test access <span aria-hidden="true">→</span></button></div>
+      </section>
+
+      <section id="step-4" aria-labelledby="head-4" hidden>
+        <p class="label">Step 4 of 4</p>
+        <h1 id="head-4" tabindex="-1">Try it together.</h1>
+        <p class="intro">Ask your teammate to use their own account. Check each item as you go.</p>
+        <div class="preview">
+          <p class="label">Ask this question</p>
+          <h2 id="test-text">How do I suggest a change? Who do I tell and where?</h2>
+          <button type="button" class="text-button" data-copy="test-text">Copy question</button>
+        </div>
+        <div id="checks">
+          <label class="check"><input type="checkbox"><span>They opened the private resource using their own sign-in.</span></label>
+          <label class="check"><input type="checkbox"><span>They found the right contact, channel and page date.</span></label>
+          <label class="check"><input type="checkbox"><span id="scope-test"></span></label>
+        </div>
+        <div class="notice" id="success" hidden>
+          <h2>Your first answer is live.</h2>
+          <p>Bookmark <a class="repo-link" data-path="/tree/main/playbook" target="_blank" rel="noopener noreferrer">your private playbook</a>. Next, <a href="https://github.com/corsilva94/company-brain-template/blob/main/guides/interview.md" target="_blank" rel="noopener noreferrer">interview a teammate</a> about one question they answer every week.</p>
+        </div>
+        <p class="hint">Before expanding, <a href="https://github.com/corsilva94/company-brain-template/blob/main/guides/access.md#remove-access-and-prove-it" target="_blank" rel="noopener noreferrer">practice removing access</a>. Give other audiences a separate private playbook and assistant.</p>
+        <div class="actions"><button class="back" type="button" data-step="3">← Back</button><a class="quiet" href="https://github.com/corsilva94/company-brain-template/blob/main/guides/rollout.md" target="_blank" rel="noopener noreferrer">Client handoff checklist ↗</a></div>
+      </section>
+      <section id="invited" aria-labelledby="head-5" hidden>
+        <p class="label">For teammates</p>
+        <h1 id="head-5" tabindex="-1">Use your invitation.</h1>
+        <p class="intro">Open the private link your team sent you. You don’t need to make another copy.</p>
+        <h2>I got a chat link</h2>
+        <p>Sign into the invited work account, open the assistant and start a new chat. Ask the question below and check the source.</p>
+        <h2>I got a GitHub invitation</h2>
+        <p>Accept the invite with your own account. Open the company’s private link and select <strong>playbook → start-here.md</strong>. Look for the approved answer and its review date.</p>
+        <div class="preview"><p class="label">Your first question</p><p id="reader-text">How do I suggest a change? Name the person or role to contact, the channel, the page title and the review date.</p><button class="text-button" type="button" data-copy="reader-text">Copy question</button></div>
+        <p class="hint">Only have this public guide? Ask the setup owner for the private link. Don’t paste credentials or customer details into chat.</p>
+      </section>
+      <p class="feedback" role="status" id="feedback"></p>
+    </div>
+  </main>
+  <footer><span>Progress stays in this tab until you refresh.</span><div><a href="https://github.com/corsilva94/company-brain-template/blob/main/guides/setup.md" rel="noopener noreferrer" target="_blank">Written guide</a> <a href="https://github.com/corsilva94/company-brain-template/blob/main/guides/help.md" rel="noopener noreferrer" target="_blank">Troubleshooting</a></div></footer>
+</body>
+</html>
