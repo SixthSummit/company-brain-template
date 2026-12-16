@@ -43,7 +43,7 @@ Please tell me where you’d send a correction. If the link doesn’t open, tell
 
 ## When two groups should see different things
 
-1. Start from the **blank public template** again. [Create a second private copy](https://github.com/new?template_owner=corsilva94&template_name=company-brain-template&name=partner-playbook&visibility=private) in the company organization. Confirm the owner and Private badge. Do not fork, rename or duplicate the staff repository.
+1. Start from the **blank public template** again. [Create a second private copy](https://github.com/new?template_owner=SixthSummit&template_name=company-brain-template&name=partner-playbook&visibility=private) in the company organization. Confirm the owner and Private badge. Do not fork, rename or duplicate the staff repository.
 2. Have the approver review each page specifically for this group. Rewrite it for this audience, set **Audience** to **Partners**, and remove staff-only references, contacts, pricing, private links and record details. Never put restricted text in this repository, even in a draft or an old version.
 3. Use an independent assistant with **only** the approved partner pages. Give partners the assistant link only. Do not add partners to the staff team, give them GitHub keys or connect a staff account. Keep partner access off until the client authorizes it and the isolation test passes.
 4. Test from a non-admin account. Check that staff-only questions produce no content, staff links fail, and the person cannot reach the staff assistant. If the provider cannot isolate the audience, keep access closed.

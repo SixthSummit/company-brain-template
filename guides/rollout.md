@@ -42,5 +42,5 @@ Record dates and pass/fail results in the client system. Skip chat-only checks f
 ```text
 We’ll set up a private playbook your company owns. Please bring the person who manages your GitHub organization, one question your team gets all the time and a teammate who can try the answer. We’ll make the first page together and check that the right people can reach it. No customer files or passwords needed.
 
-Open the setup guide at https://corsilva94.github.io/company-brain-template/
+Open the setup guide at https://sixthsummit.github.io/company-brain-template/
 ```

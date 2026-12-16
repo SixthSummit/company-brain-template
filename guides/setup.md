@@ -1,6 +1,6 @@
 # Owner setup
 
-[Home](../README.md) · [Invited teammate](team.md) · [Guided setup](https://corsilva94.github.io/company-brain-template/)
+[Home](../README.md) · [Invited teammate](team.md) · [Guided setup](https://sixthsummit.github.io/company-brain-template/)
 
 You need a browser, your own GitHub login and one person who knows how the team works. Only the person setting this up needs GitHub if everyone else will use a shared assistant.
 
@@ -14,8 +14,8 @@ Use the **company’s GitHub organization**. Think of it as the company account 
 
 ## 2. Make one private copy
 
-1. Sign in. [Open the copy form](https://github.com/new?template_owner=corsilva94&template_name=company-brain-template&name=company-brain&visibility=private). Or visit the [public template](https://github.com/corsilva94/company-brain-template) → **Use this template → Create a new repository**.
-2. Look for the template **corsilva94/company-brain-template**. Set **Owner** to your company organization and name the new repository **company-brain**. Leave **Include all branches** off if offered.
+1. Sign in. [Open the copy form](https://github.com/new?template_owner=SixthSummit&template_name=company-brain-template&name=company-brain&visibility=private). Or visit the [public template](https://github.com/SixthSummit/company-brain-template) → **Use this template → Create a new repository**.
+2. Look for the template **SixthSummit/company-brain-template**. Set **Owner** to your company organization and name the new repository **company-brain**. Leave **Include all branches** off if offered.
 3. Select **Private**, then **Create repository**. On the new page check the name at the top reads **your organization / company-brain** and the badge reads **Private**. Bookmark it.
 4. Open **Settings → Collaborators & teams** and confirm the people and apps with access. Keep GitHub Pages off for client copies. If the owner or visibility is wrong, stop before adding information. Start a clean private copy under the right owner.
 

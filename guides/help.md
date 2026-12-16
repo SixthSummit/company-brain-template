@@ -5,7 +5,7 @@
 | What happened | What to try |
 | --- | --- |
 | I see the public template again | Open the bookmarked **company / private copy**. New copies initially have the same README. Look at the owner and Private badge first. |
-| I don’t see Use this template | Sign in and [open the copy form](https://github.com/new?template_owner=corsilva94&template_name=company-brain-template&name=company-brain&visibility=private). Confirm the template and Private selection before creating. |
+| I don’t see Use this template | Sign in and [open the copy form](https://github.com/new?template_owner=SixthSummit&template_name=company-brain-template&name=company-brain&visibility=private). Confirm the template and Private selection before creating. |
 | Our organization isn’t in the Owner list | Ask a company organization owner to create the private copy or grant permission. Don’t put company information in a personal fallback. |
 | I created the copy under the wrong owner or visibility | Stop before adding anything. Create the correct blank private copy. If information was exposed, immediately involve the company administrator. Deleting a file cannot erase its history. |
 | My teammate gets 404 or “not found” | Confirm the exact invited username, correct work account and invitation acceptance. Check organization sign-in, pending or expired invitations, team membership and effective role. Resend the private link. Keep it private. |
